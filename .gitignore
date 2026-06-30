@@ -1,0 +1,23 @@
+# Excel 数据文件
+*.xlsx
+
+# 搜索缓存
+search_temp/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 日志
+*.log
+
+# 系统文件
+Thumbs.db
+Desktop.ini
